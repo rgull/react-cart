@@ -23,10 +23,10 @@
     "stripe": "^7.0.0"
   },
   "scripts": {
-    "start": "concurrently \"npm run server\" \"react-scripts start\"",
+    "start": "node init && concurrently \"npm run server\" \"react-scripts start\"",
     "server": "nodemon backend/app",
     "wdio": "wdio",
-    "build": "react-scripts build",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "test:coverage": "npm run test -- --coverage",
     "format": "prettier --write \"**/*.+(js|json|css)\"",
